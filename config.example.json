@@ -1,0 +1,59 @@
+{
+  "credentials": {
+    "stu_id": "你的学号",
+    "password": "你的密码"
+  },
+
+  "max_concurrent_low": 2,
+  "max_seen": 2000,
+
+  "feishu": {
+    "use_card": true,
+    "webhooks": {
+      "default":  "https://open.feishu.cn/open-apis/bot/v2/hook/your-default-webhook",
+      "homework": "https://open.feishu.cn/open-apis/bot/v2/hook/your-homework-webhook",
+      "exam":     "https://open.feishu.cn/open-apis/bot/v2/hook/your-exam-webhook",
+      "grade":    "https://open.feishu.cn/open-apis/bot/v2/hook/your-grade-webhook"
+    }
+  },
+
+  "llm": {
+    "enabled": false,
+    "api_key": "sk-xxx",
+    "model": "qwen-turbo",
+    "max_tokens": 300
+  },
+
+  "sources": {
+    "homework": {
+      "enabled": true,
+      "types": [0, 1, 2]
+    },
+    "exam": {
+      "enabled": true
+    },
+    "grade": {
+      "enabled": true,
+      "ctype": ""
+    }
+  },
+
+  "notifiers": {
+    "homework": {
+      "target": "homework",
+      "ddl_warn_days": 3,
+      "ddl_urgent_days": 1,
+      "target_by_type": {
+        "课程设计": "homework",
+        "实验报告": "homework",
+        "作业": "homework"
+      }
+    },
+    "exam": {
+      "target": "exam"
+    },
+    "grade": {
+      "target": "grade"
+    }
+  }
+}

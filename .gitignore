@@ -1,0 +1,21 @@
+# --- 隐私(必须) ---
+config.json
+state.json
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+
+# --- 系统 ---
+.DS_Store
+Thumbs.db

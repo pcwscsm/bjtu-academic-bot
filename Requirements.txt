@@ -1,0 +1,4 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+ddddocr>=1.4.11
+dashscope>=1.20.0
